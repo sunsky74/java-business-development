@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java 业务开发"
+  short_description: "Java 与 Spring 业务开发分层、异常、日志和测试规范"
+  default_prompt: "Use $java-business-development to implement or review Java business code."
